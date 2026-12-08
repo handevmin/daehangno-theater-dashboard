@@ -34,37 +34,37 @@
     ]
   },
   "ai": {
-    "hashtag": "수험생의 쉼",
-    "moodTitle": "휴식의 순간",
-    "moodDesc": "수능 후 긴장 푸는\n소설의 첫눈 같은 순간\n연극으로 만끽하세요.",
-    "vibe": "휴식 · 감성",
+    "hashtag": "따뜻한 포옹",
+    "moodTitle": "포근한 날",
+    "moodDesc": "포옹으로 따뜻함을 전하는\n허그데이와 대설의 추위를\n녹여줄 연극을 만나보세요.",
+    "vibe": "힐링 · 감동",
     "tags": [
-      "수능",
-      "소설",
-      "휴식",
-      "감성",
-      "연극"
+      "포옹",
+      "따뜻함",
+      "겨울",
+      "힐링",
+      "감동"
     ],
     "plays": [
       {
-        "title": "포쉬 [대학로]",
-        "venue": "굿씨어터 (굿씨어터)",
-        "from": "2026.11.03",
-        "to": "2027.01.24",
+        "title": "WBB: We Borrowed Brokenness [대학로]",
+        "venue": "링크더스페이스(LINK THE SPACE) (2관)",
+        "from": "2026.12.11",
+        "to": "2027.03.07",
         "runtime": "1시간 50분",
         "age": "17",
-        "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF302924_261012_131605.jpg",
-        "quote": "수능 후 긴장 풀기에 적합한 연극"
+        "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306732_261117_150807.png",
+        "quote": "대설의 겨울, 상처를 위로하는 이야기"
       },
       {
-        "title": "설강화 [대학로]",
-        "venue": "큐씨어터(구. 수상한흥신소전용관)",
-        "from": "2026.11.20",
-        "to": "2027.01.03",
-        "runtime": "1시간 40분",
-        "age": "17",
-        "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304882_261030_104339.jpg",
-        "quote": "소설 절기의 감성적 분위기 연극"
+        "title": "투셰 [대학로]",
+        "venue": "대학로 자유극장 (자유문화발전소) (대학로 자유극장 (자유문화발전소) )",
+        "from": "2026.11.28",
+        "to": "2027.01.24",
+        "runtime": "1시간 30분",
+        "age": "12",
+        "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304638_261028_102406.gif",
+        "quote": "허그데이를 맞아 따뜻한 감동을 선사"
       }
     ]
   }
