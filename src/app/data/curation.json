@@ -34,37 +34,37 @@
     ]
   },
   "ai": {
-    "hashtag": "따뜻한 포옹",
-    "moodTitle": "포근한 날",
-    "moodDesc": "포옹으로 따뜻함을 전하는\n허그데이와 대설의 추위를\n녹여줄 연극을 만나보세요.",
-    "vibe": "힐링 · 감동",
+    "hashtag": "따뜻한 겨울",
+    "moodTitle": "포옹과 따뜻함",
+    "moodDesc": "허그데이와 성탄의 설렘을\n느낄 수 있는 따뜻한 공연\n두 편을 소개합니다.",
+    "vibe": "감동 · 설렘",
     "tags": [
       "포옹",
       "따뜻함",
-      "겨울",
-      "힐링",
-      "감동"
+      "성탄절",
+      "설렘",
+      "겨울"
     ],
     "plays": [
       {
-        "title": "WBB: We Borrowed Brokenness [대학로]",
-        "venue": "링크더스페이스(LINK THE SPACE) (2관)",
-        "from": "2026.12.11",
+        "title": "슛 더 크로우 (Shoot the Crow)",
+        "venue": "링크아트센터 (벅스홀)",
+        "from": "2026.12.08",
         "to": "2027.03.07",
-        "runtime": "1시간 50분",
-        "age": "17",
-        "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306732_261117_150807.png",
-        "quote": "대설의 겨울, 상처를 위로하는 이야기"
+        "runtime": "1시간 45분",
+        "age": "14",
+        "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305968_261110_134826.jpg",
+        "quote": "허그데이에 어울리는 따뜻한 연극"
       },
       {
-        "title": "투셰 [대학로]",
-        "venue": "대학로 자유극장 (자유문화발전소) (대학로 자유극장 (자유문화발전소) )",
-        "from": "2026.11.28",
-        "to": "2027.01.24",
-        "runtime": "1시간 30분",
-        "age": "12",
-        "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304638_261028_102406.gif",
-        "quote": "허그데이를 맞아 따뜻한 감동을 선사"
+        "title": "설강화 [대학로]",
+        "venue": "큐씨어터(구. 수상한흥신소전용관) (큐씨어터(구. 수상한흥신소전용관))",
+        "from": "2026.11.20",
+        "to": "2027.01.03",
+        "runtime": "1시간 40분",
+        "age": "18",
+        "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304882_261030_104339.jpg",
+        "quote": "성탄절의 설렘을 느끼게 하는 공연"
       }
     ]
   }
